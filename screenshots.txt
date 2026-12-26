@@ -1,0 +1,5 @@
+homepage.png
+uploaded_digit.png
+processed_image.png
+prediction_result.png
+confidence_graph.png
